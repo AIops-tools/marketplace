@@ -126,7 +126,7 @@
         "source": "url",
         "url": "https://github.com/AIops-tools/Fabric-AIops.git"
       },
-      "description": "Governed Cisco Meraki + ACI fabric ops: uplink RCA, ACI endpoint trace; 37 tools with audit/undo.",
+      "description": "Governed Cisco Meraki/Catalyst/ACI, Arista CVP & UniFi ops — 40 MCP tools with audit.",
       "keywords": [
         "aiops",
         "mcp",
